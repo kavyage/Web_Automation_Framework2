@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" parallel="methods" data-provider-thread-count="3">
+    <listeners>
+        <listener class-name="org.waf.listners.TestNGListners_Failed"/>
+    </listeners>
+    <parameter name="cucumber.filter.tags" value="@Regression"/>
+    <test name="waf Automation" preserve-order="true">
+        <classes>
+            <class name="org.waf.runner.TestRunnerFailed"/>
+        </classes>
+    </test>
+</suite>

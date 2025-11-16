@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" parallel="methods" data-provider-thread-count="5">
+    <listeners>
+        <listener class-name="org.waf.listners.TestNGListners"/>
+    </listeners>
+    <parameter name="cucumber.filter.tags" value="@featuretagname"/>
+    <test name="waf Automation">
+        <classes>
+            <class name="org.waf.runner.TestRunner"/>
+        </classes>
+    </test>
+</suite>
